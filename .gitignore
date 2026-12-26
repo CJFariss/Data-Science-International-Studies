@@ -39,3 +39,5 @@ vignettes/*.pdf
 
 # R Environment Variables
 .Renviron
+# macOS folder settings
+.DS_Store
